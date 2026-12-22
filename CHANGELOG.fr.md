@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=25fe95da5f43fae0641ff604c5210e725b1d82a17c49eb0f7f6f48b4d0af6b3b -->
+<!-- phil-dev source-sha256=e2a53b74fa65f349abf79f6733e2af95ae8842fffd25d74b27973913826d4316 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,9 +7,14 @@ Tous les changements notables de `phil/incident-mode` sont consignés dans ce fi
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
 
-## Non publié
+## 0.2.2-alpha - 2026-12-22
 
-La prochaine version est la 0.2.1-alpha.
+### Corrigé
+
+- Un incident dure le temps prévu autour d'un changement d'heure, quand l'horloge est dans un fuseau qui en a un :
+  l'écart était d'une heure.
+
+## 0.2.1-alpha - 2026-12-08
 
 Pour mettre à jour : élargissez la colonne `id` de `phil_incident_activation` à un `VARCHAR(36)`, avec la migration
 qu'écrit `doctrine:migrations:diff` ; les lignes déjà là gardent leurs 32 caractères. Mettez aussi
